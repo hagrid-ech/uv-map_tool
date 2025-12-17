@@ -1,4 +1,4 @@
 world = True
 if True:
-    print("Hello, World!")
+    print("hi!")
     
