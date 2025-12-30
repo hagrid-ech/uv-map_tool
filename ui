@@ -1,4 +1,0 @@
-world = True
-if True:
-    print("hi!")
-    
